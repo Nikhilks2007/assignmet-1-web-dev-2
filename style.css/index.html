@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment1</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+  <div class="container">
+
+    <div class="text">
+      <h2>🎯 Smart Event Dashboard</h2>
+    </div>
+
+    <!-- LEFT: FORM -->
+    <form class="form">
+      <h3>Add New Event</h3>
+
+      <label>Event Title</label>
+      <input type="text" id="eventTitle" placeholder="Enter event title" required />
+
+      <label>Event Date</label>
+      <input type="date" id="eventDate" required />
+
+      <label>Category</label>
+      <select id="category">
+        <option>Conference</option>
+        <option>Workshop</option>
+        <option>Meetup</option>
+        <option>Webinar</option>
+        <option>Social</option>
+      </select>
+
+      <label>Description</label>
+      <textarea id="description" placeholder="Enter event description"></textarea>
+
+      <input class="btn" type="submit" value="Add Event" />
+    </form>
+
+    <!-- RIGHT: EVENTS -->
+    <div class="events">
+      <h3>My Events</h3>
+
+      <div class="event-buttons">
+        <button class="clearall">Clear All Events</button>
+        <button class="sample">Add Sample Events</button>
+      </div>
+
+      <div class="cards"></div>
+    </div>
+
+    <!-- DOM DEMO -->
+    <div class="domContainer">
+      <h3>DOM Manipulation Demo</h3>
+      <div class="dom-box">
+        <p id="keyOutput" class="key-text">You pressed: None</p>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a8c0ff, #8fd3f4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  grid-template-areas:
+    "title title"
+    "form events"
+    "dom dom";
+  gap: 25px;
+}
+
+/* Title */
+.text {
+  grid-area: title;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6f7cff, #9d5cff);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* Form Section */
+.form {
+  grid-area: form;
+  background: #f3f6ff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form h3 {
+  color: #6f7cff;
+  margin-bottom: 5px;
+}
+
+.form label {
+  font-size: 13px;
+  color: #444;
+}
+
+.form input,
+.form select,
+.form textarea {
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid #d6dcff;
+  font-size: 13px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form textarea {
+  resize: none;
+  height: 70px;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  border-color: #6f7cff;
+  box-shadow: 0 0 0 2px rgba(111, 124, 255, 0.2);
+}
+
+/* Buttons */
+.btn,
+.clearall,
+.sample {
+  background: linear-gradient(135deg, #6f7cff, #9d5cff);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  height: 38px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover,
+.clearall:hover,
+.sample:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(111, 124, 255, 0.4);
+}
+
+/* Events Section */
+.events {
+  grid-area: events;
+  background: #f3f6ff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  
+}
+
+.events h3 {
+  color: #6f7cff;
+  margin-bottom: 15px;
+}
+
+/* Top Buttons */
+.events button {
+  width: 48%;
+  margin-bottom: 15px;
+  
+}
+
+.events button:first-child {
+  margin-right: 4%;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.card {
+  width: 200px;
+  background: #e9eeff;
+  padding: 15px;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.card p {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.card button {
+  padding: 4px 10px;
+  font-size: 11px;
+  border-radius: 12px;
+  border: none;
+  background: #6f7cff;
+  color: white;
+  margin-bottom: 6px;
+}
+
+/* Delete Button */
+.dlt {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 20px;
+  height: 20px;
+  background: #ff5b5b;
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* DOM Section */
+.domContainer {
+  grid-area: dom;
+  background: #f3f6ff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.domContainer h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.dom-box {
+  background: #f7f9ff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #d6dcff;
+  font-size: 13px;
+}
+
+.key-text {
+  margin-top: 10px;
+  color: #6f7cff;
+  font-weight: 600;
+}
